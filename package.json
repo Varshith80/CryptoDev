@@ -1,0 +1,28 @@
+{
+  "name": "anti-counterfeit-fmcg",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Complete anti-counterfeit FMCG verification system with blockchain and IPFS",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:manufacturer": "cd apps/manufacturer-portal && npm run dev",
+    "dev:consumer": "cd apps/consumer-pwa && npm run dev",
+    "build:manufacturer": "cd apps/manufacturer-portal && npm run build",
+    "build:consumer": "cd apps/consumer-pwa && npm run build",
+    "install:all": "npm install && cd apps/manufacturer-portal && npm install && cd ../consumer-pwa && npm install",
+    "compile:contracts": "cd contracts && npx hardhat compile"
+  },
+  "keywords": [
+    "blockchain",
+    "anti-counterfeit",
+    "fmcg",
+    "ipfs",
+    "polygon"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
